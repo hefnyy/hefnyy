@@ -5,14 +5,6 @@ I am a passionate **Hardware Verification & Digital Design Engineer** (Class of 
 
 ---
 
-### 🚀 Featured Project: PCIe/AXI Bridge
-I am currently working on the **Design and Verification of a PCIe/AXI Bridge**, specifically focusing on:
-* **PCIe Gen 6** Transaction Layer (TLP) and Data Link Layer.
-* **Quality of Service (QoS)** and Flow Control implementation.
-* **AXI4 Protocol** integration.
-* Building a complete **UVM-based Testbench** for functional coverage and architectural validation.
-
----
 
 ### 🛠 Tech Stack & Tools
 
@@ -28,20 +20,15 @@ I am currently working on the **Design and Verification of a PCIe/AXI Bridge**, 
 
 ---
 
-### 🏆 Achievements
-* **2nd Place:** MECA Egypt Academy - Smart Agriculture Project (NADA).
-* **UVM Specialist:** Completed intensive 6-week professional training in SystemVerilog/UVM flow.
-
----
 
 ### 📈 GitHub Stats
-![Hefny's Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
+![Hefny's Stats](https://github-readme-stats.vercel.app/api?username=hefnyy&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hefnyy&layout=compact&theme=tokyonight)
 
 ---
 
 ### 📫 Let's Connect!
-* **LinkedIn:** [linkedin.com/in/your-profile](https://www.linkedin.com/in/your-profile)
-* **Email:** [your-email@example.com]
+* **LinkedIn:** https://www.linkedin.com/in/mohamed-hefny/
+* **Email:** mohammedahefny1111@gmail.com
 
 *"Verification is not just about finding bugs; it's about proving the impossible."*
